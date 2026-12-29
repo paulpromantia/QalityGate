@@ -138,7 +138,7 @@ export class Test1 extends React.Component<Props, State> {
                 <Button
                   title="-"
                   onPress={this.onDecremnent}
-                  accessibilityLabel="increment"
+                  accessibilityLabel="decrement"
                   color="red"
                 />
               </View>
